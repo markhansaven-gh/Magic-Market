@@ -1,0 +1,57 @@
+@font-face {
+  font-family: 'Cormorant Garamond';
+  src: url('@fontsource-variable/cormorant-garamond/files/cormorant-garamond-latin-wght-normal.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'DM Sans';
+  src: url('@fontsource-variable/dm-sans/files/dm-sans-latin-wght-normal.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 100 1000;
+  font-display: swap;
+}
+
+:root {
+  font-family: 'DM Sans', 'Segoe UI', sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  color-scheme: dark;
+  --display: 'Cormorant Garamond', Georgia, serif;
+  --ink: #f5f0e7;
+  --muted: #b9b5c1;
+  --faint: #9994a5;
+  --line: #35323f;
+  --gold: #e5bf79;
+  --lavender: #c9b1ee;
+  --gutter: clamp(20px, 5vw, 80px);
+  color: var(--ink);
+  background: #100f15;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 280px; }
+button, select { font: inherit; }
+button { cursor: pointer; }
+button:disabled { cursor: default; }
+button, a, select { -webkit-tap-highlight-color: transparent; }
+button:focus-visible, a:focus-visible, select:focus-visible {
+  outline: 2px solid #e5cafa;
+  outline-offset: 4px;
+}
+button { color: inherit; }
+h1, h2, h3, p, ul, dl, dd { margin: 0; }
+img { display: block; max-width: 100%; }
+svg { flex-shrink: 0; stroke-width: 1.7; }
+::selection { color: #fbf6ff; background: #60447d; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

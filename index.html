@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#15131b" />
+    <meta name="description" content="Visit Craig’s Magic Shop and the blacksmith to learn new abilities for your adventurers." />
+    <link rel="icon" type="image/png" href="./src/assets/market-mark.png?inline" />
+    <title>Magic Market</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>Enable JavaScript to open the ability shop.</noscript>
+    <script type="module">
+      if (!import.meta.env) {
+        location.replace('./dist/index.html');
+      } else {
+        import('./src/main.jsx');
+      }
+    </script>
+  </body>
+</html>
